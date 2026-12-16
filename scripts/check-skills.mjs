@@ -14,7 +14,6 @@ const AREAS = ["findings", "overview"]
 
 // Every skill in skills/ must be listed, with the area it declares or null.
 const EXPECTED = {
-  "show-me-pr": "overview",
   "review-anvil-pr": "findings",
   "review-anvil": null,
   "review-anvil-readonly": null,

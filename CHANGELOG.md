@@ -8,6 +8,7 @@ Releases are git tags. Install one with `npx skills@1 add 'prehistoriq/skills#<t
 
 ### Skills
 
+- `show-me-pr` is gone. Use [`/pr`](https://github.com/mattpocock/skills) from mattpocock/skills to explain a pull request. An installed copy keeps working, and `prehistoriq/skills#v0.3.0` still has it.
 - `prehistoriq`. The bridge skill is now a short reference to `prq areas`, `prq areas --skill <name>`, `prq guide <area>` and `prq share`. It says that `prq`'s output wins over the skill. It no longer lists areas, bound skills or format rules.
 
 ### Guides
