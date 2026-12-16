@@ -17,7 +17,6 @@ npx skills@1 add 'prehistoriq/skills#v0.2.0'
 | Area | Default skill | What it writes |
 | --- | --- | --- |
 | `findings` | `review-anvil-pr` | A review report whose findings prehistoriq shows next to their code |
-| `overview` | `show-me-pr` | `overview.md` with four perspectives on the PR, drawn as Mermaid diagrams |
 
 A skill declares its area in its frontmatter with `metadata.prehistoriq-area`.
 
@@ -25,7 +24,6 @@ A skill declares its area in its frontmatter with `metadata.prehistoriq-area`.
 
 | Skill | Purpose |
 | --- | --- |
-| `show-me-pr` | Explains a PR as one Markdown overview. Adapted from HumanLayer's show-me, MIT. |
 | `prehistoriq` | A reference to the `prq` commands that say what is shared, in which format, and share it. |
 | `review-anvil-pr` | Reviews a GitHub PR with several agents and posts the report as a PR comment. |
 | `review-anvil` | The review engine the presets run. |
